@@ -22,14 +22,14 @@
     "notes": "Maj jaaj"
   },
   "meshes": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "tag": "v1.15.3",
-    "asset": "meshes-v1.0.0.pack",
-    "sha256": "00f7ffb1db519477e326ae046462c75c4f3ebddadff8e65ba468575d62ec0379",
-    "notes": "test maillage"
+    "asset": "meshes-v1.0.1.pack",
+    "sha256": "08e79c9206743b3b9917afe68dc104c9e39625a9f31118575179ffbae5d0c4e4",
+    "notes": "pack remeshed"
   },
   "signature": {
     "kid": "r1",
-    "value": "3SJs3PWZSGw3ohZDP7B1J2r2lotVaQFavXAzF/tdc3owZT9PPRzgqcbTqWZaQXv4/qgbC35Nrp6hpXhcSbTxCA=="
+    "value": "U/duCmxpuA6qRKf3n9f5UjAYPIDSVOmsrI9eug94fPR9SBPKcgWxlqmb08H0EUcFRo22Nptczi3W65h1NVXkDQ=="
   }
 }
