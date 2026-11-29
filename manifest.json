@@ -1,28 +1,35 @@
 {
   "app": {
-    "version": "1.15.2",
-    "tag": "v1.15.2",
-    "asset": "Fabaesto.Setup.1.15.2.exe",
-    "sha256": "7d544e2a0d0397537076dd676baa373f287cacc9673d5946162ef88ded9316ec",
-    "notes": "test panel",
-    "sha512": "HkVCq7zmQH1AkSQ9zJDWEkqxx0OzKIGrqao84ONgYwABH2NxQc9rKYSMUfQZ9+e1jVGF9oT23dDfxRZWIZORjQ=="
+    "version": "1.15.3",
+    "tag": "v1.15.3",
+    "asset": "Fabaesto.Setup.1.15.3.exe",
+    "sha256": "26cb71ebe29516dc70bf8260042cbc9fdb604fe97a36fcaf609c40df3081eb53",
+    "notes": "test maillage",
+    "sha512": "GUj4KcLfkWLJ/iwlaLgPSd5CgD1dnHw5FV9XCKgDHEpN898J3BTlH5ubdS3tdr4DF5lwcnS4mnYKE/WOu/qDFw=="
   },
   "ldraw": {
     "version": "1.0.0",
-    "tag": "v1.15.2",
+    "tag": "v1.15.3",
     "asset": "ldraw-v1.0.0.zip",
     "sha256": "182af992233e20652978246ab0f5f7fff6d2f432bd25a67fff0ed878cbb5cb06",
     "notes": "26/10 MAJ"
   },
   "themeThumbs": {
     "version": "2.1.0",
-    "tag": "v1.15.2",
+    "tag": "v1.15.3",
     "asset": "thumbs-v2.1.0.zip",
     "sha256": "af3f86f84fbc7ac9606fdb04a1b17d28768f801f97ca0d7013bbeb3000b33feb",
     "notes": "Maj jaaj"
   },
+  "meshes": {
+    "version": "1.0.0",
+    "tag": "v1.15.3",
+    "asset": "meshes-v1.0.0.pack",
+    "sha256": "00f7ffb1db519477e326ae046462c75c4f3ebddadff8e65ba468575d62ec0379",
+    "notes": "test maillage"
+  },
   "signature": {
     "kid": "r1",
-    "value": "TIr7x7Eoyjcx+ktqPH6GN34f4qF4XgWjVDHRJuUx2g+nf0aBzkReAL5y6ibikS5j7F+AkKxVkFD2zQXidAsYAQ=="
+    "value": "3SJs3PWZSGw3ohZDP7B1J2r2lotVaQFavXAzF/tdc3owZT9PPRzgqcbTqWZaQXv4/qgbC35Nrp6hpXhcSbTxCA=="
   }
 }
